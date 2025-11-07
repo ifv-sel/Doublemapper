@@ -13,7 +13,7 @@ dotnet run
 
 # Run with workarounds
 export DOTNET_TieredCompilation=0
-export DOTNET_JitMinOpts=1  
+export DOTNET_JitMinOpts=1
 export DOTNET_gcServer=0
 export DOTNET_ReadyToRun=0
 export DOTNET_EnableWriteXorExecute=0
@@ -56,3 +56,7 @@ scp -r bin/Release/net8.0/linux-arm/publish/* 192.168.1.40:/reproducer
 ssh root@169.254.188.75
 /reproducer/DoublemapperReproducer
 ```
+
+## Memory Monitor
+
+Check out [watch_doublemapper.py](watch_doublemapper.py) for watching the Doublemapper's impact on memory.
